@@ -260,7 +260,7 @@
     position:absolute;top:14px;right:14px;z-index:3;font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.14em;font-weight:600;
     background:rgba(7,6,5,.72);border:1px solid rgba(255,160,64,.5);color:var(--violet-soft);padding:5px 11px;border-radius:999px;backdrop-filter:blur(4px);
   }
-  /* Poster covers (Mausam & SAM Bot, both 4:3 landscape): whole picture always
+  /* Poster cover (SAM Bot, 4:3 landscape): whole picture always
      visible — contained in full over a blurred copy of itself, never cropped */
   .proj-cover.poster{background:#100d0b}
   .proj-cover.poster img.cover-bg{
