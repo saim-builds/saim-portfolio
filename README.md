@@ -6,7 +6,7 @@ Latest portfolio code, har file alag alag.
 - `index.html` — page ka structure/content
 - `css/style.css` — sari styling (orange + black + white theme, responsive)
 - `js/script.js` — JavaScript (moving ring/icons, count-up stats waghera)
-- `assets/` — profile pic aur project pics (VU Ultra, EtsyLens, Medora, SAM Bot / Study Assistant landscape, Mausam, Amazon Clone)
+- `assets/` — profile pic aur project pics (VU Ultra, EtsyLens, Medora, SAM Bot / Study Assistant landscape)
 - `assets/icons/` — real SVG icons (GitHub, LinkedIn, tech stacks)
 
 ## Chalana
